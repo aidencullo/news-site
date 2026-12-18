@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #111;
+  background: #fdfcf9;
+  line-height: 1.55;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.topbar { background: #111; color: #eee; font-family: Helvetica, Arial, sans-serif; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; gap: 16px; padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
+.masthead { text-align: center; padding-top: 32px; padding-bottom: 16px; border-bottom: 4px double #111; }
+.masthead h1 { font-size: clamp(42px, 8vw, 76px); margin: 0; letter-spacing: -1px; }
+.masthead p { font-style: italic; color: #555; margin: 6px 0 18px; }
+nav { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+nav a { color: #111; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { padding-top: 28px; padding-bottom: 12px; }
+.lead { display: grid; grid-template-columns: 2fr 1fr; gap: 36px; padding-bottom: 28px; border-bottom: 1px solid #ccc; }
+.lead h2 { font-size: clamp(30px, 4.5vw, 46px); line-height: 1.12; margin: 6px 0 10px; }
+.kicker { font-family: Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #b00020; margin: 0; }
+.byline { font-family: Helvetica, Arial, sans-serif; font-size: 13px; color: #666; margin: 0 0 12px; }
+.briefing { border-left: 1px solid #ddd; padding-left: 24px; }
+.briefing h3, .weather h3 { font-family: Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-size: 14px; border-bottom: 2px solid #111; padding-bottom: 6px; }
+.briefing ul { padding-left: 18px; }
+.briefing li { margin-bottom: 12px; }
+.briefing a { color: #111; text-decoration: none; font-weight: 700; }
+.briefing a:hover { text-decoration: underline; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; padding-top: 28px; }
+.grid article { border-top: 3px solid #111; padding-top: 14px; }
+.grid h2 { font-size: 24px; line-height: 1.2; margin: 6px 0 8px; }
+footer { border-top: 4px double #111; margin-top: 28px; padding-top: 16px; padding-bottom: 32px; text-align: center; color: #666; font-family: Helvetica, Arial, sans-serif; font-size: 13px; }
+@media (max-width: 760px) {
+  .lead { grid-template-columns: 1fr; }
+  .briefing { border-left: none; padding-left: 0; border-top: 1px solid #ddd; padding-top: 16px; }
+}
