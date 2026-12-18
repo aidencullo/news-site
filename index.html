@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dummy Daily — News</title>
+<meta name="description" content="A simple dummy news site with placeholder articles.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <span id="today"></span>
+    <span>All stories on this page are fictional dummy articles.</span>
+  </div>
+</header>
+
+<header class="masthead wrap">
+  <h1>The Dummy Daily</h1>
+  <p>All the placeholder news that&rsquo;s fit to print.</p>
+  <nav>
+    <a href="#top">Top Stories</a>
+    <a href="#local">Local</a>
+    <a href="#tech">Tech</a>
+    <a href="#culture">Culture</a>
+    <a href="#sport">Sport</a>
+  </nav>
+</header>
+
+<main class="wrap" id="top">
+  <section class="lead">
+    <article>
+      <p class="kicker">Top Story</p>
+      <h2>Local Cat Elected Mayor in Landslide, Promises More Naps</h2>
+      <p class="byline">By Jane Placeholder &middot; Staff Writer</p>
+      <p>In a result absolutely no pollster predicted &mdash; largely because no pollster was asked &mdash; a neighborhood cat named Biscuit has won the mayoral election with 94% of the vote. Supporters cited his calm demeanor, his excellent whiskers, and his platform of longer naps and fuller food bowls.</p>
+      <p>&ldquo;He just sat there and looked confident,&rdquo; said one voter, who asked not to be named because she is also fictional. Biscuit&rsquo;s first act in office will be to knock a pen off the mayoral desk, slowly, while maintaining eye contact.</p>
+    </article>
+    <aside class="briefing">
+      <h3>The Briefing</h3>
+      <ul>
+        <li><a href="#local">Town clock runs five minutes fast, residents arrive early for everything</a></li>
+        <li><a href="#tech">New app does one thing, does it adequately</a></li>
+        <li><a href="#culture">Man finishes book he started in 2019, &ldquo;worth it&rdquo;</a></li>
+        <li><a href="#sport">Underdogs win, favorites insist it was all part of the plan</a></li>
+      </ul>
+      <div class="weather">
+        <h3>Weather</h3>
+        <p><strong>Today:</strong> Partly cloudy with a chance of dummy data.<br>
+        <strong>Tomorrow:</strong> More of the same, but slightly different.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section class="grid">
+    <article id="local">
+      <p class="kicker">Local</p>
+      <h2>Town Clock Runs Five Minutes Fast, Everyone Secretly Pleased</h2>
+      <p class="byline">By Sam Sample</p>
+      <p>Residents have been arriving early to meetings, trains, and dentist appointments ever since the town clock drifted five minutes ahead last Tuesday. Officials say they could fix it, but morale has never been higher and nobody wants to be the one to ruin it.</p>
+    </article>
+
+    <article id="tech">
+      <p class="kicker">Tech</p>
+      <h2>New App Does One Thing, Does It Adequately</h2>
+      <p class="byline">By Pat Placeholder</p>
+      <p>A startup has launched an app that performs a single task, adequately, without asking users to create an account, join a community, or upgrade to premium. Industry analysts are baffled. &ldquo;It just&hellip; works,&rdquo; one said, staring into the middle distance.</p>
+    </article>
+
+    <article id="culture">
+      <p class="kicker">Culture</p>
+      <h2>Man Finishes Book He Started in 2019, Calls It &ldquo;Worth It&rdquo;</h2>
+      <p class="byline">By Robin Dummy</p>
+      <p>After seven years, three bookmarks, and one long period where the book served as a coaster, a local man has finished the novel he started in 2019. &ldquo;The middle dragged,&rdquo; he admitted, &ldquo;but the ending really tied it together. Probably. I skimmed a bit near the end.&rdquo;</p>
+    </article>
+
+    <article id="sport">
+      <p class="kicker">Sport</p>
+      <h2>Underdogs Win Thriller, Favorites Insist It Was All Part of the Plan</h2>
+      <p class="byline">By Casey Filler</p>
+      <p>In a match that had everything &mdash; goals, near-goals, and at least one person in the crowd holding a sign upside down &mdash; the underdogs pulled off a famous victory. The favorites&rsquo; coach praised his team&rsquo;s &ldquo;commitment to making it interesting.&rdquo;</p>
+    </article>
+
+    <article>
+      <p class="kicker">Science</p>
+      <h2>Scientists Confirm Water Is Still Wet, Study Finds</h2>
+      <p class="byline">By Dr. Lorem Ipsum</p>
+      <p>A landmark study published this week confirms, with what researchers describe as &ldquo;high confidence,&rdquo; that water remains wet. The team plans follow-up research into whether the sky is, in fact, up.</p>
+    </article>
+
+    <article>
+      <p class="kicker">Business</p>
+      <h2>Local Bakery Sells Out of Bread, Customers Describe It as &ldquo;Good Bread&rdquo;</h2>
+      <p class="byline">By Morgan Mockup</p>
+      <p>The bakery on the corner sold out of sourdough by 10 a.m. for the third day running. Economists attribute the phenomenon to the bread being, by all accounts, really quite good.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>The Dummy Daily &middot; A dummy news site with fictional placeholder articles &middot; Built by Aiden Cullo</p>
+</footer>
+
+<script>
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+</script>
+</body>
+</html>
