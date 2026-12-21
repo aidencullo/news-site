@@ -67,3 +67,18 @@ figure.hero figcaption { font-family: Helvetica, Arial, sans-serif; font-size: 1
 .bibliography p { font-size: 15px; line-height: 1.55; margin: 0 0 10px; padding-left: 28px; text-indent: -28px; }
 .bibliography a { color: #111; word-break: break-all; }
 @media (max-width: 560px) { .timeline li { grid-template-columns: 1fr; gap: 2px; } }
+
+/* Cleaner article spacing */
+.article { padding-top: 40px; padding-bottom: 24px; }
+.article .kicker { margin-bottom: 14px; }
+.article .headline { margin-bottom: 20px; }
+.article .dek { margin: 0 0 28px; }
+.article .byline-rule { margin: 0 0 36px; padding: 14px 0; }
+figure.hero { margin-bottom: 40px; }
+figure.hero figcaption { padding-top: 12px; padding-bottom: 16px; }
+.article p { margin: 0 0 26px; }
+.article h3 { margin: 48px 0 16px; }
+.pullquote { margin: 44px 0; }
+.timeline { margin: 44px 0; padding: 22px 0 12px; }
+.bibliography { margin-top: 56px; padding-top: 24px; }
+.bibliography p { margin-bottom: 14px; }
