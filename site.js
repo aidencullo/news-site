@@ -1,0 +1,17 @@
+// Reading time + gentle scroll-in reveal
+(function(){
+  var art=document.querySelector('.article');
+  if(art){
+    var words=art.innerText.trim().split(/\s+/).length;
+    var mins=Math.max(1,Math.round(words/200));
+    var by=art.querySelector('.byline');
+    if(by && !/min read/.test(by.textContent)) by.textContent += ' · ' + mins + ' min read';
+  }
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els=document.querySelectorAll('.article > p, .article figure, .article aside, .article blockquote, .front article, .front .center, .grid article');
+  els.forEach(function(el){ el.classList.add('reveal'); });
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:0.08});
+  els.forEach(function(el){ io.observe(el); });
+})();
