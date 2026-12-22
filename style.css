@@ -166,3 +166,9 @@ footer p { font-family: 'IM Fell English', Georgia, serif; font-style: italic; f
 
 /* Byline refinement */
 .byline, .article .byline-rule, footer p { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 15px; font-weight: 500; color: #7a6547; }
+
+/* Scroll-in reveal + image treatment */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+figure.hero img { width: 100%; height: auto; display: block; }
+.grid article img.thumb { width: 100%; height: auto; display: block; margin-bottom: 10px; filter: sepia(.25); border: 1px solid #c9b98f; padding: 4px; background: #f8f2df; box-sizing: border-box; }
