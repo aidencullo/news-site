@@ -219,3 +219,8 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
 .chart{margin:36px 0}.chart-title{font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#211a12;margin-bottom:12px}
 
 .section-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;margin:36px 0 10px;color:#211a12}
+
+.byline-block{margin:0 0 28px;padding:14px 0;border-top:1px solid #c9b48a;border-bottom:1px solid #c9b48a}
+.byline-author{margin:0 0 4px;font-size:15px}
+.byline-date{font-size:12px;letter-spacing:.02em;margin:0}
+.article .dek{font-size:19px}
