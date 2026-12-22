@@ -12,7 +12,6 @@ body {
     radial-gradient(ellipse 520px 340px at 88% 22%, rgba(150,104,52,.11), transparent 70%),
     radial-gradient(ellipse 640px 420px at 50% 78%, rgba(133,90,44,.10), transparent 72%),
     radial-gradient(ellipse 300px 200px at 78% 92%, rgba(150,104,52,.13), transparent 70%),
-    radial-gradient(circle 90px at 93% 6%, transparent 58px, rgba(120,78,36,.16) 60px, rgba(120,78,36,.05) 66px, transparent 72px),
     repeating-linear-gradient(0deg, rgba(90,64,32,.022) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(90deg, rgba(90,64,32,.018) 0 1px, transparent 1px 4px),
     linear-gradient(180deg, #f6efdb 0%, #f1e6cb 55%, #eee0c0 100%);
