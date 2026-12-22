@@ -211,3 +211,5 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
 .byline-author{font-family:Helvetica,Arial,sans-serif;font-style:normal;font-size:14px;color:#333;margin:0 0 3px}
 .byline-author strong{color:#111}
 .byline-date{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#7a6547;margin:0}
+
+.byline strong,.byline-author strong{font-weight:800;color:#111}
