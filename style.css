@@ -224,3 +224,5 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
 .byline-author{margin:0 0 4px;font-size:15px}
 .byline-date{font-size:12px;letter-spacing:.02em;margin:0}
 .article .dek{font-size:19px}
+
+.experiment-tagline{margin:24px 0 24px 28px;padding:14px 20px;border-left:3px solid #b8a888;background:rgba(120,105,80,.08);color:#5c5344;font-style:italic;font-size:18px;line-height:1.55}
