@@ -213,3 +213,5 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
 .byline-date{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#7a6547;margin:0}
 
 .byline strong,.byline-author strong{font-weight:800;color:#111}
+
+.article .dek{color:#3d3d3d;font-weight:500;font-size:21px;line-height:1.5}
