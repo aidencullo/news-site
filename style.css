@@ -172,3 +172,33 @@ footer p { font-family: 'IM Fell English', Georgia, serif; font-style: italic; f
 .reveal.in { opacity: 1; transform: none; }
 figure.hero img { width: 100%; height: auto; display: block; }
 .grid article img.thumb { width: 100%; height: auto; display: block; margin-bottom: 10px; filter: sepia(.25); border: 1px solid #c9b98f; padding: 4px; background: #f8f2df; box-sizing: border-box; }
+
+/* Spacing pass: room to breathe */
+.wrap { padding-left: 28px; padding-right: 28px; }
+.masthead { padding-top: 44px; padding-bottom: 8px; }
+.masthead p { margin: 14px 0 26px; }
+.masthead nav { padding: 16px 0; gap: 18px 34px; }
+.front { padding: 44px 0 56px; gap: 0; }
+.front .rail-left { padding-right: 36px; }
+.front .center { padding: 0 40px; }
+.front .rail-right { padding-left: 36px; }
+.front article { padding: 26px 0 30px; }
+.front article:first-of-type { padding-top: 6px; }
+.front h2 { margin: 12px 0 14px; }
+.front p { margin: 0 0 16px; }
+.front figure { margin: 0 0 24px; }
+.front figcaption { margin-top: 12px; line-height: 1.5; }
+.rail-head { margin: 0 0 18px; padding-bottom: 12px; }
+.kicker { margin-bottom: 10px; }
+.byline { margin-top: 18px; }
+.article { padding-top: 40px; padding-bottom: 72px; }
+.article .headline { margin: 16px 0 20px; }
+.article .dek { margin: 0 0 26px; line-height: 1.55; }
+.article figure.hero { margin: 34px 0 40px; }
+.article p { margin: 0 0 30px; line-height: 1.72; }
+footer { padding: 36px 28px 48px; margin-top: 24px; }
+@media (max-width: 900px) {
+  .front .rail-left, .front .center, .front .rail-right { padding: 28px 0; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .masthead { padding-top: 32px; }
+}
