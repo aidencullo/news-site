@@ -14,3 +14,5 @@
   },{threshold:0.08});
   els.forEach(function(el){ io.observe(el); });
 })();
+
+const td=document.getElementById("today-date");if(td)td.textContent=new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
