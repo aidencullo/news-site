@@ -4,7 +4,7 @@
   if(art){
     var words=art.innerText.trim().split(/\s+/).length;
     var mins=Math.max(1,Math.round(words/200));
-    var rt=art.querySelector('.read-time'); if(rt) rt.textContent=mins+' min read'; var by=art.querySelector('.byline'); if(by && !rt && !/min read/.test(by.textContent)) by.textContent += ' · ' + mins + ' min read';
+    var rt=art.querySelector('.read-time'); if(rt) rt.textContent=mins+' min read · '+words.toLocaleString()+' words'; var by=art.querySelector('.byline'); if(by && !rt && !/min read/.test(by.textContent)) by.textContent += ' · ' + mins + ' min read';
   }
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var els=document.querySelectorAll('.article > p, .article figure, .article aside, .article blockquote, .front article, .front .center, .grid article');
