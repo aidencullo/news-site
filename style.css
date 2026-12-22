@@ -202,3 +202,6 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
   .wrap { padding-left: 20px; padding-right: 20px; }
   .masthead { padding-top: 32px; }
 }
+
+.sources{font-size:.85rem;font-style:italic;color:#5a4632;border-top:1px solid #b8a888;padding-top:.8rem;margin-top:2rem;line-height:1.6}
+.sources a{color:inherit}
