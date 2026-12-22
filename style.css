@@ -217,3 +217,5 @@ footer { padding: 36px 28px 48px; margin-top: 24px; }
 .article .dek{color:#3d3d3d;font-weight:500;font-size:21px;line-height:1.5}
 
 .chart{margin:36px 0}.chart-title{font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:#211a12;margin-bottom:12px}
+
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:24px;margin:36px 0 10px;color:#211a12}
