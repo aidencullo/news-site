@@ -162,3 +162,7 @@ img { max-width: 100%; }
 .byline, .article .byline-rule { font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 14.5px; color: #6d5c40; letter-spacing: .01em; }
 .front .byline, .grid .byline { font-size: 14.5px; }
 footer p { font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 14.5px; }
+
+
+/* Byline refinement */
+.byline, .article .byline-rule, footer p { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 15px; font-weight: 500; color: #7a6547; }
