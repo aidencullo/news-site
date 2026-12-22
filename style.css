@@ -141,3 +141,19 @@ figure.hero figcaption { font-family: Helvetica, Arial, sans-serif; font-size: 1
 figure.hero img, .front .center figure img { filter: sepia(.28) contrast(1.02); border: 1px solid #c9b98f; padding: 6px; background: #f8f2df; }
 .ticker { background: rgba(248,242,223,.55); }
 footer { border-top: 3px double #211a12; }
+
+/* Mobile hardening: no sideways overflow / stray zoom affordances */
+html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; }
+@media (max-width: 700px) {
+  .wrap { padding: 0 16px; }
+  .topbar-inner { justify-content: center; text-align: center; }
+  .topbar .brandline span { display: none; }
+  .ticker-inner { flex-wrap: wrap; white-space: normal; overflow-x: visible; gap: 8px 18px; justify-content: center; }
+  .masthead { padding-top: 22px; }
+  .masthead h1 { font-size: clamp(40px, 13vw, 56px); }
+  .masthead nav { gap: 14px 20px; }
+  .front .center h2 { font-size: 34px; }
+  .article .headline { font-size: 38px; }
+  .article .byline-rule { flex-direction: column; gap: 4px; }
+}
