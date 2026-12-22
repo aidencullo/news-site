@@ -2,7 +2,7 @@
 (function(){
   var art=document.querySelector('.article');
   if(art){
-    var words=art.innerText.trim().split(/\s+/).length;
+    var els2=art.querySelectorAll(':scope > p:not(.kicker):not(.dek):not(.sources), :scope > h3'); var txt=''; els2.forEach(function(e){txt+=' '+e.innerText;}); var words=txt.trim().split(/\s+/).length;
     var mins=Math.max(1,Math.round(words/200));
     var rt=art.querySelector('.read-time'); if(rt) rt.textContent=mins+' min read · '+words.toLocaleString()+' words'; var by=art.querySelector('.byline'); if(by && !rt && !/min read/.test(by.textContent)) by.textContent += ' · ' + mins + ' min read';
   }
